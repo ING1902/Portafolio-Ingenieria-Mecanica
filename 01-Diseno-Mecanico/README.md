@@ -6,7 +6,7 @@ ensambles y planos de ingeniería mecánica.
 ## Software utilizado
 - Autodesk Inventor
 - AutoCAD
-- Fusion 360
+- ANSYS
 
 ## Evidencias
 - Modelos 3D
