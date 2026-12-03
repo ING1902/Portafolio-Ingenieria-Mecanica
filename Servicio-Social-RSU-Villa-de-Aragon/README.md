@@ -35,7 +35,8 @@ Urbanos (RSU), ubicada en Villa de Aragón, CDMX.
 
 En este repositorio se presentan evidencias técnicas,
 fotográficas y documentales de las actividades
-desarrolladas durante el servicio social.
+desarrolladas durante el servicio social. 
+CON SUMA AUTORIZACIÓN DE LAS AUTORIDADES PREVIAMENTE
 
 ## Competencias desarrolladas
 
